@@ -177,7 +177,7 @@
   <link rel="preload" href="/fonts/bellefair-400-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/manrope-var-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/fonts/fonts.css" />
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=15" />
 </head>
 <body>
   <header class="site-header">
@@ -236,41 +236,42 @@
     </section>
 
     <section class="section" id="about">
-      <div class="container two-column">
-        <div>
+      <div class="container about-layout">
+        <figure class="about__photo">
+          <picture>
+            <source type="image/avif" sizes="(max-width: 860px) 320px, 480px"
+              srcset="img/chris-fan-480.avif 480w, img/chris-fan-720.avif 720w, img/chris-fan-920.avif 920w" />
+            <source type="image/webp" sizes="(max-width: 860px) 320px, 480px"
+              srcset="img/chris-fan-480.webp 480w, img/chris-fan-720.webp 720w, img/chris-fan-920.webp 920w" />
+            <img src="img/chris-fan-720.jpg" width="720" height="1237"
+              alt="Chris Young-Ginzburg dancing on a hilltop in a flowing pink cape and golden sunburst crown, raising a feathered wing fan"
+              loading="lazy" decoding="async" />
+          </picture>
+          <figcaption class="photo-credit">Photo: Cristie Kiley</figcaption>
+        </figure>
+        <div class="about__text">
           <p class="section-tag">About Chris</p>
-          <h2>A performer shaped by movement, theatre, and healing.</h2>
-          <figure class="about__photo">
-            <picture>
-              <source type="image/avif" sizes="(max-width: 860px) 80vw, 360px"
-                srcset="img/chris-fan-480.avif 480w, img/chris-fan-720.avif 720w, img/chris-fan-920.avif 920w" />
-              <source type="image/webp" sizes="(max-width: 860px) 80vw, 360px"
-                srcset="img/chris-fan-480.webp 480w, img/chris-fan-720.webp 720w, img/chris-fan-920.webp 920w" />
-              <img src="img/chris-fan-720.jpg" width="720" height="1237"
-                alt="Chris Young-Ginzburg dancing on a hilltop in a flowing pink cape and golden sunburst crown, raising a feathered wing fan"
-                loading="lazy" decoding="async" />
-            </picture>
-          </figure>
-        </div>
-        <div class="stack">
-          <p>
-            Chris Young-Ginzburg, also known as <strong>Fluidgirl</strong>, is a multidisciplinary movement artist, dancer, performer,
-            and creative facilitator with over 20 years of experience in dance and theatrical expression.
-          </p>
-          <p>
-            Rooted in the street dance style of <strong>popping</strong> and <strong>freestyle dance</strong>, her artistic practice has been
-            enriched through training in <strong>mime, clown,</strong> and <strong>physical theater</strong>. Her work explores musicality,
-            character development, shapeshifting, storytelling, and the relationship between imagination and movement.
-          </p>
-          <p>
-            As the creator of <strong>Freestyle Playground</strong> and <strong>Temple of Expression</strong>, Chris is passionate about
-            cultivating spaces for artistic exploration, authentic expression, and creative collaboration. Through teaching, performing,
-            and curating events, she brings together the worlds of dance and theater, celebrating the limitless possibilities of human expression.
-          </p>
-          <p>
-            Chris is also a sound healer and holistic practitioner, and that dimension informs her artistry. Performance, for her,
-            is not separate from healing; both are ways of listening, transforming, and helping people reconnect with themselves.
-          </p>
+          <h2 class="about__title">A performer shaped by movement, theatre, and healing.</h2>
+          <div class="stack">
+            <p>
+              Chris Young-Ginzburg, also known as <strong>Fluidgirl</strong>, is a multidisciplinary movement artist, dancer, performer,
+              and creative facilitator with over 20 years of experience in dance and theatrical expression.
+            </p>
+            <p>
+              Rooted in the street dance style of <strong>popping</strong> and <strong>freestyle dance</strong>, her artistic practice has been
+              enriched through training in <strong>mime, clown,</strong> and <strong>physical theater</strong>. Her work explores musicality,
+              character development, shapeshifting, storytelling, and the relationship between imagination and movement.
+            </p>
+            <p>
+              As the creator of <strong>Freestyle Playground</strong> and <strong>Temple of Expression</strong>, Chris is passionate about
+              cultivating spaces for artistic exploration, authentic expression, and creative collaboration. Through teaching, performing,
+              and curating events, she brings together the worlds of dance and theater, celebrating the limitless possibilities of human expression.
+            </p>
+            <p>
+              Chris is also a sound healer and holistic practitioner, and that dimension informs her artistry. Performance, for her,
+              is not separate from healing; both are ways of listening, transforming, and helping people reconnect with themselves.
+            </p>
+          </div>
         </div>
       </div>
     </section>
