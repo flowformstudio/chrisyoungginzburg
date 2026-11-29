@@ -119,7 +119,33 @@
   <style>
     .site-nav a[aria-current="page"] { color: var(--ink); }
     .site-nav a[aria-current="page"]::after { transform: scaleX(1); }
+    .perf-hero__video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 30%;
+      z-index: 0;
+    }
+    .perf-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(90deg, rgba(47, 36, 30, 0.88) 0%, rgba(47, 36, 30, 0.62) 45%, rgba(47, 36, 30, 0.15) 100%);
+    }
+    .perf-hero__inner { position: relative; z-index: 2; }
+    @media (prefers-reduced-motion: reduce) { .perf-hero__video { display: none; } }
+    @media (max-width: 640px) {
+      .perf-hero::after { background: rgba(47, 36, 30, 0.6); }
+    }
     .perf-hero {
+      position: relative;
+      overflow: hidden;
+      min-height: clamp(420px, 62vh, 640px);
+      display: flex;
+      align-items: center;
       padding: clamp(4.5rem, 10vw, 7rem) 0 clamp(3.5rem, 8vw, 5.5rem);
       background:
         radial-gradient(ellipse at 85% 0%, rgba(200, 150, 79, 0.24), transparent 55%),
@@ -173,7 +199,10 @@
 
   <main id="top">
     <section class="perf-hero">
-      <div class="container">
+      <video class="perf-hero__video" autoplay muted loop playsinline preload="metadata" poster="/img/performances-hero-poster.jpg" aria-hidden="true">
+        <source src="/video/performances-hero.mp4" type="video/mp4" />
+      </video>
+      <div class="container perf-hero__inner">
         <p class="eyebrow">Fluidgirl · Movement, dance &amp; theater</p>
         <h1>Performances</h1>
         <svg class="flow-line" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 22 C 70 4, 120 4, 180 20 S 290 38, 350 20 S 470 2, 530 18 S 590 30, 598 24" pathLength="1"/></svg>
