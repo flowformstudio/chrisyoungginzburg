@@ -63,7 +63,7 @@
         "name": "Past Productions",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "item": { "@type": "TheaterEvent", "name": "EVOLUTION: A Sound Healing Performance", "startDate": "2023-03-18T18:15:00-07:00", "eventStatus": "https://schema.org/EventScheduled", "location": { "@type": "Place", "name": "Youth Annex", "address": { "@type": "PostalAddress", "streetAddress": "425 Morris St", "addressLocality": "Sebastopol", "addressRegion": "CA", "addressCountry": "US" } }, "organizer": { "@id": "https://www.grovecirclehealing.com/#business" }, "performer": { "@id": "https://www.chrisyoungginzburg.com/#chris" }, "image": "https://www.chrisyoungginzburg.com/img/flyer-evolution-2023.jpg" } },
-          { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "The Goddess Gaia", "dateCreated": "2017", "description": "An evening of performance honoring the spirit of Mother Earth.", "creator": { "@id": "https://www.chrisyoungginzburg.com/#chris" }, "image": "https://www.chrisyoungginzburg.com/img/flyer-goddess-gaia.jpg" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "The Goddess Gaia", "dateCreated": "2017", "description": "An evening of performance honoring the spirit of Mother Earth.", "subjectOf": { "@type": "VideoObject", "name": "The Goddess Gaia trailer", "url": "https://www.youtube.com/watch?v=ZmZOSk8XUy8", "embedUrl": "https://www.youtube-nocookie.com/embed/ZmZOSk8XUy8", "thumbnailUrl": "https://i.ytimg.com/vi/ZmZOSk8XUy8/hqdefault.jpg" }, "creator": { "@id": "https://www.chrisyoungginzburg.com/#chris" }, "image": "https://www.chrisyoungginzburg.com/img/flyer-goddess-gaia.jpg" } },
           { "@type": "ListItem", "position": 3, "item": { "@type": "TheaterEvent", "name": "Conversations with Nature: The Voice of the Trees", "startDate": "2015-07-18T20:00:00-07:00", "eventStatus": "https://schema.org/EventScheduled", "location": { "@type": "Place", "name": "MVMNT Studio", "address": { "@type": "PostalAddress", "streetAddress": "2973 Sacramento St", "addressLocality": "Berkeley", "addressRegion": "CA", "addressCountry": "US" } }, "performer": { "@id": "https://www.chrisyoungginzburg.com/#chris" }, "image": "https://www.chrisyoungginzburg.com/img/flyer-voice-of-the-trees-2015.jpg" } }
         ]
       },
@@ -190,6 +190,10 @@
     .production figcaption { margin-top: 1rem; }
     .production h3 { font-size: clamp(1.35rem, 2vw, 1.6rem); margin: 0 0 0.3rem; color: #fff8ee; }
     .production__meta { font-size: 0.92rem; color: rgba(247, 236, 223, 0.75); margin: 0 0 0.5rem; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .production__link { margin: 0.8rem 0 0; font-size: 0.95rem; }
+    .production__link a { color: #e8c48a; text-decoration: underline; text-underline-offset: 3px; }
+    .production__link a:hover, .production__link a:focus-visible { color: #fff8ee; }
     .production__desc { font-size: 0.98rem; color: rgba(247, 236, 223, 0.88); margin: 0; }
     @media (max-width: 860px) { .productions { grid-template-columns: 1fr; max-width: 440px; } }
     .costumes__intro { max-width: 60ch; color: var(--muted); margin: -0.4rem 0 clamp(2rem, 4vw, 3rem); }
@@ -336,6 +340,7 @@
               <h3>The Goddess Gaia</h3>
               <p class="production__meta">2017</p>
               <p class="production__desc">An evening of performance honoring the spirit of Mother Earth.</p>
+              <p class="production__link"><a href="https://www.youtube.com/watch?v=ZmZOSk8XUy8" target="_blank" rel="noopener">Watch the trailer<span class="visually-hidden"> for The Goddess Gaia on YouTube (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></p>
             </figcaption>
           </figure>
           <figure class="production" id="voice-of-the-trees-2015">
