@@ -107,9 +107,9 @@ button {
   white-space: nowrap;
   transition: color 0.3s ease;
 }
-@media (min-width: 861px) and (max-width: 1100px) {
-  .site-nav { gap: 1.1rem; }
-  .site-nav a { font-size: 0.86rem; }
+@media (min-width: 1101px) and (max-width: 1280px) {
+  .site-nav { gap: 1.3rem; }
+  .site-nav a { font-size: 0.88rem; }
 }
 
 .site-nav a::after {
@@ -849,7 +849,8 @@ p {
 }
 
 /* ── Responsive ── */
-@media (max-width: 860px) {
+/* Menu becomes a drop-down below 1100px so the long tab names never crowd */
+@media (max-width: 1100px) {
   .menu-toggle {
     display: inline-flex;
   }
@@ -884,7 +885,9 @@ p {
   .site-nav.is-open {
     display: flex;
   }
+}
 
+@media (max-width: 860px) {
   .two-column,
   .cards,
   .callout,
